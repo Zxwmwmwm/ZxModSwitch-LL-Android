@@ -37,7 +37,7 @@ If a mod has never been staged by LeviLauncher before, turn it on in ZxModSwitch
 ## Troubleshooting
 
 - **A mod's entry does not appear:** Make sure the mod is imported in LeviLauncher and has a valid `manifest.json` and `.so` file.
-- **A newly enabled mod does not take effect yet:** Restart Minecraft once so LeviLauncher can stage the mod's files.
+- **A newly enabled mod does not take effect yet:** Launch Levi Launcher with the mod once so LeviLauncher can stage the mod's files.
 - **A mod's effects remain after disabling:** The mod installs startup hooks that are not removed by its own disable function. Restart the game to fully unload it.
 - **Mod Menu modules are missing:** Toggle the parent mod off and back on in ZxModSwitch to re-register them.
 
