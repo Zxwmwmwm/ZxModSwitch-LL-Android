@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/Zxwmwmwm/ZxModSwitch-LL-Android"
+version = "1.0.3"
+
+[info]
+name = "ZxModSwitch"
+description = "Enable and disable native mods and their Mod Menu modules directly in-game on LeviLauncher Android."
+tags = ["utility", "client"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/ZxModSwitch-1.0.3.mcmod"]
